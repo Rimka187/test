@@ -1,0 +1,913 @@
+{
+  "titre": "Enquête DCE — Anjouan / Dahari",
+  "intro": "<p>Bonjour, je suis « nom de l'enquêteur » et je participe à un projet de recherche scientifique dans lequel nous nous intéressons à la perception des mesures de gouvernance et de co-construction des initiatives de conservation des ressources marines (réserves permanentes) à Anjouan. Le projet est mené en collaboration avec des chercheurs de l'INRAE en France et l'équipe de DAHARI. Nous souhaitons vous poser des questions sur les initiatives de conservation mises en place, ainsi que sur la pêche.<\/p><p>L'entretien comporte plusieurs parties : quelques questions générales sur vous et votre ménage, des questions sur vos activités de pêche, un exercice où l'on vous demandera de choisir entre différentes options hypothétiques de mesure de conservation, ainsi que quelques questions sur votre opinion concernant la gestion des ressources marines. L'entretien dure environ 40 minutes. Vous êtes libre de refuser de répondre à certaines questions si vous le souhaitez et de mettre fin à cet entretien à tout moment. Sachez que vos réponses sont totalement anonymes ; nous ne vous demanderons pas votre nom et ne partagerons pas vos réponses ni les informations collectées en dehors de notre équipe de recherche.<\/p><p class=\"note\">Les données seront utilisées uniquement à des fins de recherche scientifique.<\/p>",
+  "consentement": "J'ai lu et compris ces informations et j'accepte volontairement de participer à cette enquête",
+  "message_exclu": "Cette enquête s'adresse aux personnes majeures. Nous ne pouvons donc pas poursuivre l'entretien, mais nous vous remercions sincèrement du temps que vous nous avez accordé.",
+  "code_admin": "2026",
+  "libelles": {
+    "Fourniture scolaire": "Fournitures scolaires",
+    "Au-delà de la crête": "Au-delà de la crête (large)"
+  },
+  "images": {
+    "localisation": {
+      "Platier": "platier.png",
+      "Crête": "crete.png",
+      "Au-delà de la crête": "au_dela.png"
+    },
+    "zone_tampon": {
+      "Absence": "tampon_absence.png",
+      "Présence": "tampon_presence.png"
+    },
+    "temps_volontaire": {
+      "0": "0hh.png",
+      "2": "2hh.png",
+      "4": "4hh.png",
+      "6": "6hh.png"
+    },
+    "compensation": {
+      "Aucune": "comp_aucune.png",
+      "Frigo": "frigo.png",
+      "Fourniture scolaire": "fournitures.png",
+      "Hangar public": "hangar.png"
+    }
+  },
+  "sections": [
+    {
+      "id": "A",
+      "titre": "A. Caractéristiques sociodémographiques",
+      "suivant": "B",
+      "bouton": "Continuer →",
+      "sortie_si": {
+        "champ": "annee_naissance",
+        "au_dela_de": 2008
+      },
+      "questions": [
+        {
+          "id": "enqueteur",
+          "texte": "Nom de l'enquêteur",
+          "type": "text"
+        },
+        {
+          "id": "pecheur",
+          "texte": "Identifiant du pêcheur",
+          "type": "text",
+          "num": 1
+        },
+        {
+          "id": "village",
+          "texte": "Dans quel village résidez-vous actuellement ?",
+          "type": "radio",
+          "num": 2,
+          "options": [
+            {
+              "label": "Vassy",
+              "value": "1"
+            },
+            {
+              "label": "Dzindri",
+              "value": "2"
+            },
+            {
+              "label": "Imere",
+              "value": "3"
+            },
+            {
+              "label": "Salamani",
+              "value": "4"
+            },
+            {
+              "label": "Dar Salama",
+              "value": "5"
+            },
+            {
+              "label": "Bandrani Vouani",
+              "value": "6"
+            },
+            {
+              "label": "Chirove",
+              "value": "7"
+            },
+            {
+              "label": "Hamabawa",
+              "value": "8"
+            },
+            {
+              "label": "Moya",
+              "value": "9"
+            },
+            {
+              "label": "Maweni",
+              "value": "10"
+            },
+            {
+              "label": "Marontroni",
+              "value": "11"
+            },
+            {
+              "label": "Bibini",
+              "value": "12"
+            },
+            {
+              "label": "Kowé",
+              "value": "13"
+            },
+            {
+              "label": "Nindri",
+              "value": "14"
+            },
+            {
+              "label": "Vouani",
+              "value": "15"
+            }
+          ]
+        },
+        {
+          "id": "annee_naissance",
+          "texte": "Quelle est votre année de naissance ?",
+          "type": "number",
+          "num": 3,
+          "min": 1920,
+          "max": 2028
+        },
+        {
+          "id": "genre",
+          "texte": "Quel est votre genre ?",
+          "type": "radio",
+          "num": 4,
+          "options": [
+            {
+              "label": "Femme",
+              "value": "1"
+            },
+            {
+              "label": "Homme",
+              "value": "2"
+            }
+          ]
+        },
+        {
+          "id": "education",
+          "texte": "Quel est le niveau le plus élevé que vous avez atteint à l'école ?",
+          "type": "radio",
+          "num": 5,
+          "options": [
+            {
+              "label": "Aucun",
+              "value": "1"
+            },
+            {
+              "label": "École coranique (madrasa)",
+              "value": "2"
+            },
+            {
+              "label": "Primaire",
+              "value": "3"
+            },
+            {
+              "label": "Secondaire",
+              "value": "4"
+            },
+            {
+              "label": "Université",
+              "value": "5"
+            }
+          ],
+          "note": "Une seule réponse."
+        },
+        {
+          "id": "taille_menage",
+          "texte": "Combien de personnes vivent habituellement dans votre ménage ?",
+          "type": "number",
+          "num": 6,
+          "note": "Comptez toutes les personnes vivant habituellement dans votre ménage, y compris vous-même.",
+          "min": 1,
+          "max": 50
+        },
+        {
+          "id": "activite_principale",
+          "texte": "Quelle est la principale activité à laquelle vous consacrez le plus de temps ?",
+          "type": "radio",
+          "num": 7,
+          "options": [
+            {
+              "label": "Pêche",
+              "value": "1"
+            },
+            {
+              "label": "Agriculture",
+              "value": "2"
+            },
+            {
+              "label": "Élevage",
+              "value": "3"
+            },
+            {
+              "label": "Commerce",
+              "value": "4"
+            },
+            {
+              "label": "Transport (taxi, bateau)",
+              "value": "5"
+            },
+            {
+              "label": "Autres",
+              "value": "6"
+            }
+          ],
+          "note": "Une seule réponse.",
+          "autre": "6"
+        },
+        {
+          "id": "activite_secondaire",
+          "texte": "Quelle est la seconde activité à laquelle vous consacrez le plus de temps ?",
+          "type": "radio",
+          "num": 8,
+          "options": [
+            {
+              "label": "Pêche",
+              "value": "1"
+            },
+            {
+              "label": "Agriculture",
+              "value": "2"
+            },
+            {
+              "label": "Élevage",
+              "value": "3"
+            },
+            {
+              "label": "Commerce",
+              "value": "4"
+            },
+            {
+              "label": "Transport (taxi, bateau)",
+              "value": "5"
+            },
+            {
+              "label": "Autres",
+              "value": "6"
+            },
+            {
+              "label": "Aucune activité secondaire",
+              "value": "0"
+            }
+          ],
+          "note": "Une seule réponse.",
+          "autre": "6"
+        },
+        {
+          "id": "type_peche",
+          "texte": "Quel(s) type(s) de pêche pratiquez-vous ?",
+          "type": "checkbox",
+          "num": 9,
+          "options": [
+            {
+              "label": "Pêche à pied",
+              "value": "1"
+            },
+            {
+              "label": "Pêche à filet",
+              "value": "2"
+            },
+            {
+              "label": "Pêche à pirogue",
+              "value": "3"
+            },
+            {
+              "label": "Pêche à la vedette",
+              "value": "4"
+            },
+            {
+              "label": "Autre",
+              "value": "5"
+            }
+          ],
+          "note": "Plusieurs réponses possibles.",
+          "autre": "5"
+        },
+        {
+          "id": "embarcation",
+          "texte": "Pêchez-vous depuis une embarcation ?",
+          "type": "radio",
+          "num": 10,
+          "options": [
+            {
+              "label": "Oui",
+              "value": "1"
+            },
+            {
+              "label": "Non",
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "id": "techniques_peche",
+          "texte": "Quelle(s) technique(s) de pêche utilisez-vous ?",
+          "type": "checkbox",
+          "num": 11,
+          "options": [
+            {
+              "label": "Misi « pêche à ligne »",
+              "value": "1"
+            },
+            {
+              "label": "Ntsontso « harpon en fer »",
+              "value": "2"
+            },
+            {
+              "label": "Mwiri « harpon en bois »",
+              "value": "3"
+            },
+            {
+              "label": "Plongeur / Bunduki « fusil harpon »",
+              "value": "4"
+            },
+            {
+              "label": "Gnavu « pêche à filet »",
+              "value": "5"
+            },
+            {
+              "label": "Dema « pêche à la nasse »",
+              "value": "6"
+            },
+            {
+              "label": "Coupe-coupe « pêche à la machette »",
+              "value": "7"
+            }
+          ],
+          "note": "Plusieurs réponses possibles."
+        },
+        {
+          "id": "zones_peche",
+          "texte": "Dans quelles zones pêchez-vous habituellement ?",
+          "type": "checkbox",
+          "num": 12,
+          "options": [
+            {
+              "label": "Platier",
+              "value": "1"
+            },
+            {
+              "label": "Crête",
+              "value": "2"
+            },
+            {
+              "label": "Au-delà de la crête",
+              "value": "3"
+            },
+            {
+              "label": "Autres",
+              "value": "4"
+            }
+          ],
+          "note": "Plusieurs réponses possibles.",
+          "autre": "4"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "titre": "B. Connaissance des initiatives de conservation et de gestion des ressources marines",
+      "precedent": "A",
+      "suivant": "explication",
+      "bouton": "Passer aux explications",
+      "intro": "<p>Depuis plusieurs années, différentes mesures ont été mises en place à Anjouan pour protéger les ressources marines et les récifs coralliens, dans le but de protéger les écosystèmes marins (récifs, poissons) et de maintenir les moyens de subsistance pour les générations actuelles et futures. Ces mesures incluent notamment la création d'aires marines protégées, comme celles de Sishiwani par l'État comorien ou de l'appui de l'ONG Dahari dans la création de la réserve de Vassy, Moya-Kowé et Maweni. En plus de ces activités de conservation, il y a d'autres types, comme la restriction de l'usage de certains matériels de pêche comme les filets, le poison « uruva » ou d'autres techniques de pêche.<\/p><p>Ces initiatives sont généralement mises en œuvre avec l'implication de plusieurs acteurs : les associations de pêcheurs, des organisations non gouvernementales (comme Dahari), ainsi que les autorités locales (chefs de village, maires) et nationales (ministères, gouverneurs).<\/p><p><strong>Les questions suivantes portent sur vos connaissances concernant ces initiatives de conservation marine.<\/strong><\/p>",
+      "questions": [
+        {
+          "id": "participe_gestion",
+          "texte": "Avez-vous déjà participé à des activités de gestion de la pêche ?",
+          "type": "radio",
+          "num": 13,
+          "options": [
+            {
+              "label": "Oui",
+              "value": "1"
+            },
+            {
+              "label": "Non",
+              "value": "0"
+            },
+            {
+              "label": "Je préfère ne pas répondre",
+              "value": "99"
+            }
+          ],
+          "note": "Une seule réponse."
+        },
+        {
+          "id": "regle_1",
+          "texte": "Pourriez-vous citer certaines règles de gestion ? — Mesure 1",
+          "type": "text",
+          "num": 14,
+          "note": "Maximum trois (03) mesures de gestion.",
+          "requis": false
+        },
+        {
+          "id": "regle_2",
+          "texte": "Mesure 2",
+          "type": "text",
+          "requis": false
+        },
+        {
+          "id": "regle_3",
+          "texte": "Mesure 3",
+          "type": "text",
+          "requis": false
+        },
+        {
+          "id": "aide_connue",
+          "texte": "Au cours des cinq (05) dernières années, avez-vous bénéficié ou eu connaissance d'une aide matérielle ou financière de la part de projets, de programmes publics, d'ONG ou d'associations pour les pêcheurs et les ménages de votre village ?",
+          "type": "radio",
+          "num": 15,
+          "options": [
+            {
+              "label": "Oui",
+              "value": "1"
+            },
+            {
+              "label": "Non",
+              "value": "0"
+            },
+            {
+              "label": "Je préfère ne pas répondre",
+              "value": "99"
+            }
+          ],
+          "note": "Une seule réponse."
+        },
+        {
+          "id": "quand_aide",
+          "texte": "Quand avez-vous reçu une aide pour la dernière fois ?",
+          "type": "radio",
+          "num": 16,
+          "options": [
+            {
+              "label": "Moins de 5 ans",
+              "value": "1"
+            },
+            {
+              "label": "Plus de 5 ans",
+              "value": "2"
+            }
+          ],
+          "note": "Une seule réponse.",
+          "condition": {
+            "champ": "aide_connue",
+            "valeur": "1"
+          }
+        },
+        {
+          "id": "beneficiaires",
+          "texte": "Qui sont, selon vous, les principaux bénéficiaires ?",
+          "type": "checkbox",
+          "num": 17,
+          "options": [
+            {
+              "label": "Pêcheurs / Pêcheuses",
+              "value": "1"
+            },
+            {
+              "label": "Associations / groupements",
+              "value": "2"
+            },
+            {
+              "label": "Village",
+              "value": "3"
+            },
+            {
+              "label": "Autre",
+              "value": "4"
+            }
+          ],
+          "note": "Plusieurs réponses possibles.",
+          "condition": {
+            "champ": "aide_connue",
+            "valeur": "1"
+          },
+          "autre": "4"
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "titre": "D. Attitudes vis-à-vis de l'équité, compréhension et difficultés",
+      "precedent": "dce",
+      "suivant": "fin",
+      "bouton": "Terminer et enregistrer",
+      "intro": "<p>Nous allons maintenant vous poser quelques questions sur votre opinion concernant la manière dont les initiatives de conservation marine sont décidées. Ces questions portent notamment sur qui devrait être impliqué dans les décisions concernant la gestion des ressources marines. Avant de terminer, nous aimerions savoir comment vous avez vécu les questions que nous venons de vous poser, en particulier l'exercice de choix sur les différentes options. Vos réponses à cette section nous aident à vérifier que les questions étaient bien claires et adaptées.<\/p>",
+      "questions": [
+        {
+          "id": "gouv_participation",
+          "texte": "Tous les pêcheurs et pêcheuses doivent participer à la prise de décisions liée à la gestion marine.",
+          "type": "likert",
+          "num": 15,
+          "options": [
+            {
+              "label": "Très d'accord",
+              "value": "5"
+            },
+            {
+              "label": "D'accord",
+              "value": "4"
+            },
+            {
+              "label": "Neutre",
+              "value": "3"
+            },
+            {
+              "label": "Pas d'accord",
+              "value": "2"
+            },
+            {
+              "label": "Pas du tout d'accord",
+              "value": "1"
+            }
+          ],
+          "note": "Une seule réponse."
+        },
+        {
+          "id": "gouv_regles_egales",
+          "texte": "L'application des règles de gestion de la pêche et des ressources marines doit être la même pour tous les pêcheurs et pêcheuses.",
+          "type": "likert",
+          "num": 16,
+          "options": [
+            {
+              "label": "Très d'accord",
+              "value": "5"
+            },
+            {
+              "label": "D'accord",
+              "value": "4"
+            },
+            {
+              "label": "Neutre",
+              "value": "3"
+            },
+            {
+              "label": "Pas d'accord",
+              "value": "2"
+            },
+            {
+              "label": "Pas du tout d'accord",
+              "value": "1"
+            }
+          ],
+          "note": "Une seule réponse."
+        },
+        {
+          "id": "diff_choix",
+          "texte": "Avez-vous eu des difficultés à choisir entre les options ?",
+          "type": "radio",
+          "num": 17,
+          "options": [
+            {
+              "label": "Aucune difficulté",
+              "value": "1"
+            },
+            {
+              "label": "Peu de difficultés",
+              "value": "2"
+            },
+            {
+              "label": "Quelques difficultés",
+              "value": "3"
+            },
+            {
+              "label": "Beaucoup de difficultés",
+              "value": "4"
+            }
+          ],
+          "note": "Une seule réponse."
+        },
+        {
+          "id": "attr_difficiles",
+          "texte": "Y a-t-il un attribut ou plusieurs attributs qui vous ont semblé difficiles à comprendre ?",
+          "type": "radio",
+          "num": 18,
+          "options": [
+            {
+              "label": "Aucun",
+              "value": "0"
+            },
+            {
+              "label": "Quelques-uns",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "id": "attr_difficiles_liste",
+          "texte": "Lesquels ?",
+          "type": "checkbox",
+          "options": [
+            {
+              "label": "Localisation de la réserve",
+              "value": "1"
+            },
+            {
+              "label": "Zone tampon",
+              "value": "2"
+            },
+            {
+              "label": "Temps volontaire",
+              "value": "3"
+            },
+            {
+              "label": "Compensation",
+              "value": "4"
+            }
+          ],
+          "note": "Plusieurs réponses possibles.",
+          "condition": {
+            "champ": "attr_difficiles",
+            "valeur": "1"
+          }
+        },
+        {
+          "id": "diff_realisme",
+          "texte": "Les scénarios vous semblaient-ils réalistes par rapport à votre situation ?",
+          "type": "radio",
+          "num": 19,
+          "options": [
+            {
+              "label": "Oui",
+              "value": "1"
+            },
+            {
+              "label": "Non",
+              "value": "0"
+            },
+            {
+              "label": "Je préfère ne pas répondre",
+              "value": "99"
+            }
+          ],
+          "note": "Une seule réponse."
+        },
+        {
+          "id": "diff_strategie",
+          "texte": "Avez-vous utilisé une stratégie particulière pour faire vos choix ?",
+          "type": "radio",
+          "num": 20,
+          "options": [
+            {
+              "label": "J'ai choisi au hasard",
+              "value": "1"
+            },
+            {
+              "label": "Je me suis concentré sur une seule option",
+              "value": "2"
+            },
+            {
+              "label": "J'ai souvent préféré ne rien choisir",
+              "value": "3"
+            },
+            {
+              "label": "J'ai tout analysé",
+              "value": "4"
+            }
+          ],
+          "note": "Une seule réponse."
+        },
+        {
+          "id": "attr_ignores",
+          "texte": "Avez-vous ignoré certains attributs ?",
+          "type": "radio",
+          "num": 21,
+          "options": [
+            {
+              "label": "Oui",
+              "value": "1"
+            },
+            {
+              "label": "Non",
+              "value": "0"
+            },
+            {
+              "label": "Je préfère ne pas répondre",
+              "value": "99"
+            }
+          ]
+        },
+        {
+          "id": "attr_ignores_liste",
+          "texte": "Lesquels ?",
+          "type": "checkbox",
+          "num": 22,
+          "options": [
+            {
+              "label": "Localisation de la réserve",
+              "value": "1"
+            },
+            {
+              "label": "Zone tampon",
+              "value": "2"
+            },
+            {
+              "label": "Temps volontaire",
+              "value": "3"
+            },
+            {
+              "label": "Compensation",
+              "value": "4"
+            }
+          ],
+          "note": "Plusieurs réponses possibles.",
+          "condition": {
+            "champ": "attr_ignores",
+            "valeur": "1"
+          }
+        },
+        {
+          "id": "attr_ignores_pourquoi",
+          "texte": "Pourquoi aviez-vous ignoré ces attributs ?",
+          "type": "checkbox",
+          "num": 23,
+          "options": [
+            {
+              "label": "Ils ne me semblaient pas importants",
+              "value": "1"
+            },
+            {
+              "label": "Je ne vois pas l'intérêt de mettre en place des règles de gestion de la pêche",
+              "value": "2"
+            },
+            {
+              "label": "Je ne comprenais pas",
+              "value": "3"
+            },
+            {
+              "label": "Je n'avais pas le temps",
+              "value": "4"
+            },
+            {
+              "label": "Autre",
+              "value": "5"
+            }
+          ],
+          "note": "Plusieurs réponses possibles.",
+          "condition": {
+            "champ": "attr_ignores",
+            "valeur": "1"
+          },
+          "autre": "5"
+        },
+        {
+          "id": "diff_commentaires",
+          "texte": "Commentaires ou remarques libres de l'enquêteur",
+          "type": "textarea",
+          "note": "Ne figure pas au questionnaire papier : à l'usage de l'enquêteur.",
+          "requis": false
+        }
+      ]
+    }
+  ],
+  "explication": {
+    "titre": "C. Explication de l'exercice de choix",
+    "intro": "<p>Pour accompagner la mise en place des petites réserves permanentes, Dahari a initié des activités d'appui à la communauté et aux pêcheurs dans les villages. Parmi ces activités, on peut citer les programmes d'appui en agriculture, des formations en techniques de séchage, l'installation des DCP et l'installation de frigos. Dans cette partie, nous allons vous présenter plusieurs scénarios hypothétiques sur la localisation des réserves permanentes et les activités menées par Dahari dans les villages. Parmi les scénarios que nous allons vous présenter, nous vous inviterons à choisir celui que vous préférez. Prenez le temps de regarder chaque possibilité et n'hésitez pas à demander des explications si une question ou une image n'est pas claire. Si aucun des scénarios proposés ne vous intéresse, vous avez la possibilité de ne rien choisir, en choisissant l'option « je préfère ne pas choisir ».<\/p><p><strong>Cet exercice de choix n'est pas une promesse de compensations futures ou de futurs projets d'infrastructure engageant l'ONG Dahari ou l'équipe de recherche.<\/strong> L'exercice a pour but de collecter des données permettant de mieux orienter les politiques de conservation marines futures.<\/p><p><strong>Il n'y a pas de bonne ou de mauvaise réponse. Nous souhaitons simplement connaître votre avis et vos préférences.<\/strong><\/p>",
+    "attributs": [
+      {
+        "titre": "📍 Localisation de la réserve",
+        "definition": "On parle ici de l'emplacement de la réserve permanente par rapport au récif corallien.",
+        "niveaux": [
+          {
+            "libelle": "Platier",
+            "image": "platier.png",
+            "definition": "La zone la plus proche du rivage, peu profonde."
+          },
+          {
+            "libelle": "Crête",
+            "image": "crete.png",
+            "definition": "La zone récifale elle-même."
+          },
+          {
+            "libelle": "Au-delà de la crête (large)",
+            "image": "au_dela.png",
+            "definition": "En dehors du récif."
+          }
+        ]
+      },
+      {
+        "titre": "🌊 Zone tampon",
+        "definition": "En plus de la réserve permanente, où les règles sont les plus strictes (pêche interdite), une zone tampon peut être mise en place tout autour. Dans cette zone tampon, certaines activités de pêche restent autorisées, mais sous des règles plus souples que dans la réserve elle-même (par exemple, certains engins ou certaines périodes de pêche peuvent être limités, sans interdiction totale).",
+        "niveaux": [
+          {
+            "libelle": "Absence",
+            "image": "tampon_absence.png",
+            "definition": "Absence de zone tampon : seulement la réserve permanente."
+          },
+          {
+            "libelle": "Présence",
+            "image": "tampon_presence.png",
+            "definition": "Présence de zone tampon : règles souples autour de la réserve."
+          }
+        ]
+      },
+      {
+        "titre": "⏱ Temps volontaire",
+        "definition": "C'est le nombre de jours de participation aux actions de conservation des ressources marines, ou toute action en lien direct ou indirect avec les activités de conservation. Par exemple : participer aux activités de sensibilisation, aux ateliers, aux restitutions, à la surveillance, à une formation en agriculture, en techniques de pêche ou en techniques de séchage.",
+        "niveaux": [
+          {
+            "libelle": "Aucun jours/mois",
+            "image": "0hh.png"
+          },
+          {
+            "libelle": "2 jours/mois",
+            "image": "2hh.png"
+          },
+          {
+            "libelle": "4 jours/mois",
+            "image": "4hh.png"
+          },
+          {
+            "libelle": "6 jours/mois",
+            "image": "6hh.png"
+          }
+        ]
+      },
+      {
+        "titre": "🎁 Compensation",
+        "definition": "Il s'agit d'un appui matériel ou immatériel destiné à soutenir les populations affectées par la mise en place des mesures de conservation des ressources marines, en particulier dans les petites réserves permanentes.",
+        "niveaux": [
+          {
+            "libelle": "Aucune",
+            "image": "comp_aucune.png"
+          },
+          {
+            "libelle": "Frigo",
+            "image": "frigo.png"
+          },
+          {
+            "libelle": "Fournitures scolaires",
+            "image": "fournitures.png"
+          },
+          {
+            "libelle": "Hangar public",
+            "image": "hangar.png"
+          }
+        ]
+      }
+    ]
+  },
+  "dce": {
+    "suivant": "D",
+    "unite_temps": "jours/mois",
+    "libelle_optout": "Je préfère ne pas choisir",
+    "sous_libelle_optout": "Aucun des scénarios proposés ne m'intéresse.",
+    "question_optout": "Pourquoi avez-vous préféré ne pas choisir ?",
+    "raisons_optout": [
+      {
+        "label": "Aucun des deux scénarios ne m'arrange",
+        "value": "1"
+      },
+      {
+        "label": "Je préfère la situation actuelle",
+        "value": "2"
+      },
+      {
+        "label": "Les compensations proposées sont insuffisantes",
+        "value": "3"
+      },
+      {
+        "label": "Je suis opposé aux réserves permanentes",
+        "value": "4"
+      },
+      {
+        "label": "Je n'ai pas confiance dans ceux qui gèrent la réserve permanente",
+        "value": "5"
+      },
+      {
+        "label": "Ce n'est pas aux pêcheurs de faire des efforts",
+        "value": "6"
+      },
+      {
+        "label": "Je n'ai pas bien compris les scénarios",
+        "value": "7"
+      },
+      {
+        "label": "Autre raison",
+        "value": "8"
+      }
+    ],
+    "code_autre_raison": "8",
+    "attributs": [
+      {
+        "champ": "localisation",
+        "titre": "📍 Localisation"
+      },
+      {
+        "champ": "zone_tampon",
+        "titre": "🌊 Zone tampon"
+      },
+      {
+        "champ": "temps_volontaire",
+        "titre": "⏱ Temps volontaire"
+      },
+      {
+        "champ": "compensation",
+        "titre": "🎁 Compensation"
+      }
+    ]
+  }
+}

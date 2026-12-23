@@ -1,0 +1,366 @@
+{
+  "n_blocs": 2,
+  "alternatives": ["A", "B", "OptOut"],
+  "cartes": [
+    {
+      "bloc": 1,
+      "ensemble_choix": 1,
+      "alternative": "A",
+      "carte_id": "B1_S01_A",
+      "localisation": "Platier",
+      "zone_tampon": "Absence",
+      "temps_volontaire": 2,
+      "compensation": "Hangar public"
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 1,
+      "alternative": "B",
+      "carte_id": "B1_S01_B",
+      "localisation": "Au-delà de la crête",
+      "zone_tampon": "Présence",
+      "temps_volontaire": 4,
+      "compensation": "Frigo"
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 1,
+      "alternative": "OptOut",
+      "carte_id": "B1_S01_OptOut",
+      "localisation": null,
+      "zone_tampon": null,
+      "temps_volontaire": null,
+      "compensation": null
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 2,
+      "alternative": "A",
+      "carte_id": "B1_S02_A",
+      "localisation": "Platier",
+      "zone_tampon": "Présence",
+      "temps_volontaire": 0,
+      "compensation": "Fourniture scolaire"
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 2,
+      "alternative": "B",
+      "carte_id": "B1_S02_B",
+      "localisation": "Au-delà de la crête",
+      "zone_tampon": "Absence",
+      "temps_volontaire": 6,
+      "compensation": "Aucune"
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 2,
+      "alternative": "OptOut",
+      "carte_id": "B1_S02_OptOut",
+      "localisation": null,
+      "zone_tampon": null,
+      "temps_volontaire": null,
+      "compensation": null
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 3,
+      "alternative": "A",
+      "carte_id": "B1_S03_A",
+      "localisation": "Crête",
+      "zone_tampon": "Présence",
+      "temps_volontaire": 6,
+      "compensation": "Hangar public"
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 3,
+      "alternative": "B",
+      "carte_id": "B1_S03_B",
+      "localisation": "Au-delà de la crête",
+      "zone_tampon": "Absence",
+      "temps_volontaire": 0,
+      "compensation": "Frigo"
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 3,
+      "alternative": "OptOut",
+      "carte_id": "B1_S03_OptOut",
+      "localisation": null,
+      "zone_tampon": null,
+      "temps_volontaire": null,
+      "compensation": null
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 5,
+      "alternative": "A",
+      "carte_id": "B1_S05_A",
+      "localisation": "Platier",
+      "zone_tampon": "Absence",
+      "temps_volontaire": 6,
+      "compensation": "Fourniture scolaire"
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 5,
+      "alternative": "B",
+      "carte_id": "B1_S05_B",
+      "localisation": "Crête",
+      "zone_tampon": "Présence",
+      "temps_volontaire": 0,
+      "compensation": "Aucune"
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 5,
+      "alternative": "OptOut",
+      "carte_id": "B1_S05_OptOut",
+      "localisation": null,
+      "zone_tampon": null,
+      "temps_volontaire": null,
+      "compensation": null
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 6,
+      "alternative": "A",
+      "carte_id": "B1_S06_A",
+      "localisation": "Crête",
+      "zone_tampon": "Absence",
+      "temps_volontaire": 4,
+      "compensation": "Fourniture scolaire"
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 6,
+      "alternative": "B",
+      "carte_id": "B1_S06_B",
+      "localisation": "Platier",
+      "zone_tampon": "Présence",
+      "temps_volontaire": 2,
+      "compensation": "Hangar public"
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 6,
+      "alternative": "OptOut",
+      "carte_id": "B1_S06_OptOut",
+      "localisation": null,
+      "zone_tampon": null,
+      "temps_volontaire": null,
+      "compensation": null
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 7,
+      "alternative": "A",
+      "carte_id": "B1_S07_A",
+      "localisation": "Crête",
+      "zone_tampon": "Absence",
+      "temps_volontaire": 4,
+      "compensation": "Frigo"
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 7,
+      "alternative": "B",
+      "carte_id": "B1_S07_B",
+      "localisation": "Au-delà de la crête",
+      "zone_tampon": "Présence",
+      "temps_volontaire": 2,
+      "compensation": "Aucune"
+    },
+    {
+      "bloc": 1,
+      "ensemble_choix": 7,
+      "alternative": "OptOut",
+      "carte_id": "B1_S07_OptOut",
+      "localisation": null,
+      "zone_tampon": null,
+      "temps_volontaire": null,
+      "compensation": null
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 4,
+      "alternative": "A",
+      "carte_id": "B2_S04_A",
+      "localisation": "Crête",
+      "zone_tampon": "Absence",
+      "temps_volontaire": 4,
+      "compensation": "Hangar public"
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 4,
+      "alternative": "B",
+      "carte_id": "B2_S04_B",
+      "localisation": "Platier",
+      "zone_tampon": "Présence",
+      "temps_volontaire": 2,
+      "compensation": "Aucune"
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 4,
+      "alternative": "OptOut",
+      "carte_id": "B2_S04_OptOut",
+      "localisation": null,
+      "zone_tampon": null,
+      "temps_volontaire": null,
+      "compensation": null
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 8,
+      "alternative": "A",
+      "carte_id": "B2_S08_A",
+      "localisation": "Platier",
+      "zone_tampon": "Absence",
+      "temps_volontaire": 0,
+      "compensation": "Frigo"
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 8,
+      "alternative": "B",
+      "carte_id": "B2_S08_B",
+      "localisation": "Au-delà de la crête",
+      "zone_tampon": "Présence",
+      "temps_volontaire": 6,
+      "compensation": "Fourniture scolaire"
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 8,
+      "alternative": "OptOut",
+      "carte_id": "B2_S08_OptOut",
+      "localisation": null,
+      "zone_tampon": null,
+      "temps_volontaire": null,
+      "compensation": null
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 9,
+      "alternative": "A",
+      "carte_id": "B2_S09_A",
+      "localisation": "Au-delà de la crête",
+      "zone_tampon": "Présence",
+      "temps_volontaire": 0,
+      "compensation": "Hangar public"
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 9,
+      "alternative": "B",
+      "carte_id": "B2_S09_B",
+      "localisation": "Platier",
+      "zone_tampon": "Absence",
+      "temps_volontaire": 6,
+      "compensation": "Aucune"
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 9,
+      "alternative": "OptOut",
+      "carte_id": "B2_S09_OptOut",
+      "localisation": null,
+      "zone_tampon": null,
+      "temps_volontaire": null,
+      "compensation": null
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 10,
+      "alternative": "A",
+      "carte_id": "B2_S10_A",
+      "localisation": "Au-delà de la crête",
+      "zone_tampon": "Absence",
+      "temps_volontaire": 4,
+      "compensation": "Hangar public"
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 10,
+      "alternative": "B",
+      "carte_id": "B2_S10_B",
+      "localisation": "Crête",
+      "zone_tampon": "Présence",
+      "temps_volontaire": 2,
+      "compensation": "Fourniture scolaire"
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 10,
+      "alternative": "OptOut",
+      "carte_id": "B2_S10_OptOut",
+      "localisation": null,
+      "zone_tampon": null,
+      "temps_volontaire": null,
+      "compensation": null
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 11,
+      "alternative": "A",
+      "carte_id": "B2_S11_A",
+      "localisation": "Crête",
+      "zone_tampon": "Présence",
+      "temps_volontaire": 4,
+      "compensation": "Frigo"
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 11,
+      "alternative": "B",
+      "carte_id": "B2_S11_B",
+      "localisation": "Au-delà de la crête",
+      "zone_tampon": "Absence",
+      "temps_volontaire": 2,
+      "compensation": "Fourniture scolaire"
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 11,
+      "alternative": "OptOut",
+      "carte_id": "B2_S11_OptOut",
+      "localisation": null,
+      "zone_tampon": null,
+      "temps_volontaire": null,
+      "compensation": null
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 12,
+      "alternative": "A",
+      "carte_id": "B2_S12_A",
+      "localisation": "Platier",
+      "zone_tampon": "Présence",
+      "temps_volontaire": 6,
+      "compensation": "Frigo"
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 12,
+      "alternative": "B",
+      "carte_id": "B2_S12_B",
+      "localisation": "Crête",
+      "zone_tampon": "Absence",
+      "temps_volontaire": 0,
+      "compensation": "Aucune"
+    },
+    {
+      "bloc": 2,
+      "ensemble_choix": 12,
+      "alternative": "OptOut",
+      "carte_id": "B2_S12_OptOut",
+      "localisation": null,
+      "zone_tampon": null,
+      "temps_volontaire": null,
+      "compensation": null
+    }
+  ]
+}
